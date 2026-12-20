@@ -1,0 +1,9 @@
+# Uploaded patient lab files (keep folder + security rules)
+uploads/*
+!uploads/.htaccess
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
